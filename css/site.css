@@ -454,3 +454,5 @@ html{scroll-padding-top:130px}
 .how ul{grid-template-columns:repeat(4,1fr);gap:clamp(18px,2.5vw,32px)}
 @media (max-width:1000px){.how ul{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.how ul{grid-template-columns:1fr}}
+
+.heart-imgs{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:460px;margin-top:24px}.heart-imgs .heart-img{margin:0;max-width:none}
