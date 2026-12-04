@@ -424,3 +424,4 @@ html{scroll-padding-top:130px}
 .pill.big{position:absolute;left:16px;bottom:16px;background:var(--cream);border:0;padding:10px 20px;font-size:clamp(15px,1.4vw,18px);letter-spacing:.1em;color:var(--olive);box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .card .for{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ter)}
 .flowline{font:500 13px var(--mono);letter-spacing:.06em;color:var(--moss);margin:0}
+.pill.big{top:16px;bottom:auto}
