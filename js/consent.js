@@ -19,7 +19,7 @@
     if(document.getElementById('cookiebar'))return;
     var d=document.createElement('div'); d.id='cookiebar'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
     var priv=(document.querySelector('a[href$="privacy/"]')||{}).getAttribute?document.querySelector('a[href$="privacy/"]').getAttribute('href'):'/privacy/';
-    d.innerHTML='<p><b>Mag ik meekijken?</b> Ik gebruik Google Analytics om te zien hoe bezoekers mijn site gebruiken. Dat doe ik alleen als jij het goed vindt. <a href="'+priv+'">Meer in mijn privacyverklaring</a>.</p><div class="cb-btns"><button type="button" class="cb-no">Liever niet</button><button type="button" class="cb-yes">Akkoord</button></div>';
+    d.innerHTML='<p><b>Mag ik meekijken?</b> Met jouw akkoord tel ik anoniem hoe de site gebruikt wordt. <a href="'+priv+'">Privacy</a></p><div class="cb-btns"><button type="button" class="cb-no">Liever niet</button><button type="button" class="cb-yes">Akkoord</button></div>';
     document.body.appendChild(d);
     d.querySelector('.cb-yes').onclick=function(){set('ja');d.remove();loadGA()};
     d.querySelector('.cb-no').onclick=function(){set('nee');d.remove()};
