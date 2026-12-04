@@ -417,3 +417,10 @@ html{scroll-padding-top:130px}
 .promo s{color:var(--ink-2)}
 .toc span,.toc a{flex:0 0 auto}
 @media (max-width:700px){.toc span{display:none}.toc .wrap{gap:4px 20px;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(90deg,#000 85%,transparent)}}
+/* aanbod home */
+.aanbod{padding-top:clamp(36px,5vw,64px)}
+.aanbod .doors-title{padding:0 0 18px}
+.card .ph{position:relative}
+.pill.big{position:absolute;left:16px;bottom:16px;background:var(--cream);border:0;padding:10px 20px;font-size:clamp(15px,1.4vw,18px);letter-spacing:.1em;color:var(--olive);box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.card .for{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ter)}
+.flowline{font:500 13px var(--mono);letter-spacing:.06em;color:var(--moss);margin:0}
