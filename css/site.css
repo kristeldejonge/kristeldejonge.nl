@@ -245,6 +245,7 @@ p{margin:0}
 .story .origin{background:var(--olive);color:var(--cream);padding:clamp(24px,3vw,36px);border-radius:4px;font:500 clamp(19px,1.9vw,22px)/1.5 var(--serif)}
 .story .origin b{display:block;font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--sand);margin-bottom:10px}
 .how .anke{margin:28px 0 0;font:italic 500 20px/1.4 var(--serif);color:var(--olive)}
+.how .anke.big{margin:0;font-size:inherit;border:0;padding:0}.how .anke.big p{font:italic 500 clamp(26px,3vw,38px)/1.2 var(--serif);color:var(--olive);border-left:3px solid var(--ter);padding-left:22px}.how .anke.big footer{padding-left:25px;margin-top:14px}
 .how .anke footer{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--moss);margin-top:8px;font-style:normal}
 .bg{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(16px,2.4vw,28px);margin:0}
 .bg div{border-top:2px solid var(--olive);padding-top:14px;display:grid;gap:8px;align-content:start}
