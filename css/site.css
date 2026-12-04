@@ -456,3 +456,4 @@ html{scroll-padding-top:130px}
 @media (max-width:560px){.how ul{grid-template-columns:1fr}}
 
 .heart-imgs{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:460px;margin-top:24px}.heart-imgs .heart-img{margin:0;max-width:none}
+.how-top{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}.how-top img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r)}@media (max-width:760px){.how-top{grid-template-columns:1fr}}
