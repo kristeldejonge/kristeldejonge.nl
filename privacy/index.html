@@ -74,6 +74,7 @@
         <tr><td>Je mailt me</td><td>Naam, mailadres, wat je schrijft</td><td>Je antwoorden</td><td>Gerechtvaardigd belang</td></tr>
         <tr><td>We werken samen</td><td>Contact- en factuurgegevens, afspraken over de opdracht</td><td>De opdracht uitvoeren en factureren</td><td>Overeenkomst en wettelijke plicht (administratie)</td></tr>
         <tr><td>Je bezoekt de site</td><td>Technische gegevens zoals je IP-adres, in de logboeken van de host</td><td>De site veilig laten werken</td><td>Gerechtvaardigd belang</td></tr>
+        <tr><td>Je geeft toestemming voor statistieken</td><td>Gegevens over je bezoek (pagina's, duur, herkomst, klikken), met ingekort IP-adres</td><td>De site verbeteren</td><td>Toestemming</td></tr>
         </tbody></table></div>
 
       <h2>Hoe lang ik gegevens bewaar</h2>
@@ -84,7 +85,8 @@
         <tr><td>Kennismaking zonder vervolg</td><td>Tot 12 maanden na het gesprek</td></tr>
         <tr><td>Mailcontact</td><td>Tot 2 jaar na het laatste contact</td></tr>
         <tr><td>Opdrachten en facturen</td><td>7 jaar, zoals de belastingwet voorschrijft</td></tr>
-        <tr><td>Logboeken van de host</td><td>Zo kort als de host (Netlify) ze bewaart</td></tr>
+        <tr><td>Logboeken van de host</td><td>Zo kort als de host (GitHub) ze bewaart</td></tr>
+        <tr><td>Statistieken (Google Analytics)</td><td>Maximaal 14 maanden</td></tr>
         </tbody></table></div>
 
       <h2>Met wie gegevens gedeeld worden</h2>
@@ -93,15 +95,21 @@
         <thead><tr><th>Dienst</th><th>Waarvoor</th></tr></thead>
         <tbody>
         <tr><td>Google (Workspace)</td><td>Mail, agenda en de boekingspagina voor kennismakingen</td></tr>
-        <tr><td>Netlify</td><td>Hosting van deze website</td></tr>
+        <tr><td>Google Analytics</td><td>Bezoekersstatistieken, alleen met jouw toestemming</td></tr>
+        <tr><td>GitHub (GitHub Pages)</td><td>Hosting van deze website</td></tr>
         <tr><td>Anthropic (Claude)</td><td>Hulp bij het ordenen van mail en planning</td></tr>
         <tr><td>Bunni</td><td>Facturen en administratie</td></tr>
         </tbody></table></div>
       <p>Sommige van deze diensten slaan gegevens ook buiten de Europese Unie op. Dat gebeurt alleen met de waarborgen die de privacywet daarvoor vraagt.</p>
 
       <h2>Cookies en statistieken</h2>
-      <p>Deze site plaatst geen tracking- of advertentiecookies en volgt je niet met statistieken. Daarom zie je geen cookiebanner. De lettertypes staan op deze site zelf, er gaat dus niets naar Google Fonts.</p>
-      <p>Klik je op "Plan een kennismaking", dan ga je naar de boekingspagina van Google. Daar gelden de privacyregels van Google.</p>
+      <p>Ik wil graag weten hoe bezoekers mijn site gebruiken, zodat ik hem kan verbeteren. Daarvoor gebruik ik Google Analytics, maar alleen als je daar toestemming voor geeft. Bij je eerste bezoek vraag ik dat in een melding onderaan de pagina.</p>
+      <ul>
+        <li><b>Zeg je ja</b>, dan plaatst Google Analytics cookies en verzamelt het gegevens over je bezoek: welke pagina's je bekijkt, hoe lang, via welke weg je binnenkwam en of je op "Plan een kennismaking" klikt. Je IP-adres wordt daarbij ingekort, zodat het niet naar jou te herleiden is. Ik deel deze gegevens niet met Google voor andere doeleinden en gebruik ze niet voor advertenties. Ik bewaar ze maximaal 14 maanden.</li>
+        <li><b>Zeg je nee</b>, dan wordt Google Analytics niet geladen en worden er geen cookies geplaatst.</li>
+      </ul>
+      <p>Je keuze wordt in je eigen browser onthouden. Je kunt hem altijd wijzigen via <button type="button" class="cookie-link" onclick="cookieInstellingen()">cookie-instellingen</button>, of onderaan elke pagina bij "Cookies".</p>
+      <p>De lettertypes staan op deze site zelf, er gaat dus niets naar Google Fonts. Klik je op "Plan een kennismaking", dan ga je naar de boekingspagina van Google. Daar gelden de privacyregels van Google.</p>
 
       <h2>Je rechten</h2>
       <p>Je mag me altijd vragen welke gegevens ik van je heb. Je kunt ook vragen om:</p>
@@ -124,8 +132,9 @@
     <div><a class="logo" href="../">Kristel de Jonge</a><p style="margin-top:10px;max-width:34ch">Storyteller, spreker en coach. Story coaching, workshops en spreken, in het Nederlands en Engels.</p></div>
     <div><span class="label">Aanbod</span><ul><li><a href="../coaching/">Coaching</a></li><li><a href="../workshops/">Workshops</a></li><li><a href="../spreken/">Spreken</a></li><li><a href="../over/">Over Kristel</a></li></ul></div>
     <div><span class="label">Contact</span><ul><li><a href="https://calendar.app.google/wpX4HkEmAkB27zdS8" target="_blank" rel="noopener">Plan een kennismaking</a></li><li><a href="mailto:info@kristeldejonge.nl">info@kristeldejonge.nl</a></li><li><a href="https://www.linkedin.com/in/kristel-de-jonge-2260b822/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/kristel_de_jonge/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
-    <div class="legal"><span>Ik werk ook samen met De Storytelling Fabriek · ISA Training · Wonders of Work</span><span>Kristel de Jonge · KvK 77162579 · Den Haag · <a href="../privacy/">Privacy</a></span></div>
+    <div class="legal"><span>Ik werk ook samen met De Storytelling Fabriek · ISA Training · Wonders of Work</span><span>Kristel de Jonge · KvK 77162579 · Den Haag · <a href="../privacy/">Privacy</a> · <button type="button" class="cookie-link" onclick="cookieInstellingen()">Cookies</button></span></div>
   </div>
 </footer>
+<script src="../js/consent.js"></script>
 </body>
 </html>

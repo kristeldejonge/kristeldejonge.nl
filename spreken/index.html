@@ -186,7 +186,7 @@
     <div><a class="logo" href="../">Kristel de Jonge</a><p style="margin-top:10px;max-width:34ch">Storyteller, spreker en coach. Story coaching, workshops en spreken, in het Nederlands en Engels.</p></div>
     <div><span class="label">Aanbod</span><ul><li><a href="../coaching/">Coaching</a></li><li><a href="../workshops/">Workshops</a></li><li><a href="../spreken/">Spreken</a></li><li><a href="../over/">Over Kristel</a></li></ul></div>
     <div><span class="label">Contact</span><ul><li><a href="https://calendar.app.google/wpX4HkEmAkB27zdS8" target="_blank" rel="noopener">Plan een kennismaking</a></li><li><a href="mailto:info@kristeldejonge.nl">info@kristeldejonge.nl</a></li><li><a href="https://www.linkedin.com/in/kristel-de-jonge-2260b822/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/kristel_de_jonge/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
-    <div class="legal"><span>Ik werk ook samen met De Storytelling Fabriek · ISA Training · Wonders of Work</span><span>Kristel de Jonge · KvK 77162579 · Den Haag · <a href="../privacy/">Privacy</a></span></div>
+    <div class="legal"><span>Ik werk ook samen met De Storytelling Fabriek · ISA Training · Wonders of Work</span><span>Kristel de Jonge · KvK 77162579 · Den Haag · <a href="../privacy/">Privacy</a> · <button type="button" class="cookie-link" onclick="cookieInstellingen()">Cookies</button></span></div>
   </div>
 </footer>
 <script>
@@ -195,5 +195,6 @@ var m={};l.forEach(function(a){var t=document.getElementById(a.getAttribute('hre
 var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){l.forEach(function(a){a.classList.remove('on')});m[e.target.id].classList.add('on');m[e.target.id].scrollIntoView({block:'nearest',inline:'center'});}})},{rootMargin:'-35% 0px -60% 0px'});
 Object.keys(m).forEach(function(id){o.observe(document.getElementById(id))});})();
 </script>
+<script src="../js/consent.js"></script>
 </body>
 </html>

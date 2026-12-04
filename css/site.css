@@ -397,3 +397,14 @@ html{scroll-padding-top:130px}
 .go-link{display:inline-block;margin-top:10px;font:700 17px var(--sans);font-style:normal;color:var(--ter);text-decoration:none;border-bottom:2px solid currentColor}
 .go-link:hover{color:var(--olive)}
 .recog h2.topic{font-size:clamp(38px,4.4vw,60px)}
+
+/* cookiebanner */
+#cookiebar{position:fixed;left:16px;right:16px;bottom:16px;z-index:100;max-width:620px;margin-inline:auto;background:var(--olive);color:var(--cream);border-radius:var(--r);padding:20px 22px;box-shadow:0 16px 40px rgba(0,0,0,.3);display:grid;gap:14px}
+#cookiebar p{margin:0;font-size:15px;line-height:1.5;color:#e4ddcd}
+#cookiebar b{color:var(--cream)}
+#cookiebar a{color:var(--sand)}
+#cookiebar .cb-btns{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+#cookiebar button{font:700 15px var(--sans);border-radius:99px;padding:10px 20px;cursor:pointer;border:1.5px solid var(--sand)}
+#cookiebar .cb-no{background:transparent;color:var(--cream)}
+#cookiebar .cb-yes{background:var(--sand);color:var(--ink)}
+.cookie-link{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
