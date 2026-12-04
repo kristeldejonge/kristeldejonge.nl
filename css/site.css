@@ -408,3 +408,10 @@ html{scroll-padding-top:130px}
 #cookiebar .cb-no{background:transparent;color:var(--cream)}
 #cookiebar .cb-yes{background:var(--sand);color:var(--ink)}
 .cookie-link{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+
+.promo{background:var(--sand-2);border-radius:var(--r);padding:clamp(22px,3vw,34px);margin-bottom:clamp(24px,3vw,36px);display:grid;gap:10px;justify-items:start;border-left:6px solid var(--ter)}
+.promo .label{color:var(--ter)}
+.promo h3{font-size:clamp(26px,3vw,36px);color:var(--olive)}
+.promo h3 em{color:var(--ter)}
+.promo p{max-width:62ch;color:var(--ink)}
+.promo s{color:var(--ink-2)}
