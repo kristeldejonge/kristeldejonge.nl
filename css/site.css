@@ -425,3 +425,11 @@ html{scroll-padding-top:130px}
 .card .for{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ter)}
 .flowline{font:500 13px var(--mono);letter-spacing:.06em;color:var(--moss);margin:0}
 .pill.big{top:16px;bottom:auto}
+.kpis{list-style:none;margin:clamp(30px,4vw,48px) 0 0;padding:clamp(22px,3vw,32px) 0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.kpis li{display:grid;gap:6px;padding-left:18px;border-left:3px solid var(--ter)}
+.kpis b{font:700 clamp(26px,2.8vw,38px)/1.05 var(--serif);color:var(--olive);letter-spacing:-.02em}
+.kpis span{color:var(--ink-2);font-size:16px}
+@media (max-width:800px){.kpis{grid-template-columns:1fr}}
+.kpis li{align-content:start}
+.aanbod{padding-bottom:0}
+.kpis{margin-top:clamp(28px,3.5vw,44px)}
