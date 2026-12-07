@@ -467,3 +467,10 @@ html{scroll-padding-top:130px}
 .ov-row a:hover{background:var(--sand)}.ov-row a small{display:block;font-weight:400;font-size:14px;color:var(--ink-2);margin-top:4px}
 .ov-also{margin:14px 0 0;color:var(--ink-2)}.ov-also a{color:var(--ter)}
 @media (max-width:760px){.talks.two{grid-template-columns:1fr}.ov-head{display:none}.ov-row{grid-template-columns:1fr}.ov-row b{margin-top:6px}}
+/* Logo B3g */
+.logo{display:inline-flex;align-items:center;gap:10px;color:var(--olive)}
+.logo .mk{flex:none;width:34px;height:34px;border-radius:50%;background:var(--olive);color:var(--cream);display:grid;place-items:center;font:700 21px/1 var(--serif);position:relative;letter-spacing:0}
+.logo .mk:after{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:#c8673f;right:6px;bottom:8px}
+.logo .nm i{font-weight:500;color:var(--ter)}
+.logo .nm small{display:block;font:500 10px/1 var(--mono);letter-spacing:.14em;color:var(--sand);margin-top:8px}
+.foot .logo{color:var(--cream);gap:14px}.foot .logo .mk{width:48px;height:48px;font-size:29px;background:var(--cream);color:var(--olive)}.foot .logo .mk:after{width:7px;height:7px;right:9px;bottom:11px}.foot .logo .nm i{color:var(--sand)}
