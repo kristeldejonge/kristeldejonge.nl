@@ -478,3 +478,15 @@ html{scroll-padding-top:130px}
 .ticks li::before{left:2px;top:13px;width:23px;height:20px;background-size:contain;background-repeat:no-repeat}
 .recog .common{margin-top:16px}
 @media (max-width:900px){.recog{gap:14px}}
+/* vroege quote */
+.quote-strip{padding:clamp(20px,3vw,36px) 0;background:var(--sand-2)}
+.quote-strip blockquote{margin:0 auto;max-width:860px;text-align:center}
+.quote-strip p{font:italic 500 clamp(22px,2.4vw,30px)/1.3 var(--serif);color:var(--olive);margin:0}
+.quote-strip footer{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--moss);margin-top:10px}
+/* vaste knop op mobiel */
+.sticky-cta{display:none}
+@media (max-width:760px){
+ .sticky-cta{display:block;position:fixed;left:16px;right:16px;bottom:14px;z-index:90;text-align:center;background:var(--ter);color:#fff;font:700 16px var(--sans);padding:15px 20px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.22);text-decoration:none;transform:translateY(140%);transition:transform .3s}
+ .sticky-cta.show{transform:none}
+
+}

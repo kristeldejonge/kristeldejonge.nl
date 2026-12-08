@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../fonts/newsreader.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../css/site.css?v=20261208a">
+<link rel="stylesheet" href="../css/site.css?v=20261208b">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -91,7 +91,7 @@
     </div>
     <div class="hero-img"><img src="../img/playmo-groep.jpg" alt="Deelnemers aan het werk met Playmobil-poppetjes" width="1400" height="912" style="object-position:55% 50%"></div>
   </section>
-  <nav class="toc" aria-label="Op deze pagina"><div class="wrap"><span>Op deze pagina</span><a href="#herkenbaar">Herkenbaar?</a><a href="#workshops-en-trainingen">Aanbod</a><a href="#werkwijze">Werkwijze</a><a href="#praktisch">Praktisch</a><a href="#ervaringen">Ervaringen</a><a href="#kennismaking">Kennismaken</a></div></nav>
+  <nav class="toc" aria-label="Op deze pagina"><div class="wrap"><span>Op deze pagina</span><a href="#herkenbaar">Herkenbaar?</a><a href="#workshops-en-trainingen">Aanbod</a><a href="#werkwijze">Werkwijze</a><a href="#ervaringen">Ervaringen</a><a href="#praktisch">Praktisch</a><a href="#kennismaking">Kennismaken</a></div></nav>
 
 
   <section class="sec">
@@ -170,6 +170,18 @@
     </div>
   </section>
 
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head"><h2 class="topic" id="ervaringen">Ervaringen</h2><p class="tag">Wat anderen zeggen.</p></div>
+      <div class="quotes">
+        <blockquote><p>“…niet droog op een slide, maar tastbaar en direct toepasbaar.”</p><footer>Deelnemer · trainingsdag Storytelling &amp; Presenteren</footer></blockquote>
+        <blockquote><p>“Before the training day, I wasn’t sure what to expect and was a bit nervous. However, those feelings disappeared as soon as the training began. I felt very comfortable being vulnerable and experimenting with presenting.”</p><footer>Deelnemer · trainingsdag presenteren</footer></blockquote>
+        <blockquote><p>“…een wereld waarin verhalen niet alleen worden verteld, maar echt tot leven komen.”</p><footer>Deelnemer · trainingsdag Storytelling &amp; Presenteren</footer></blockquote>
+        
+      </div>
+    </div>
+  </section>
+
   <section class="sec" style="background:var(--paper)">
     <div class="wrap">
       <div class="sec-head"><h2 class="topic" id="praktisch">Praktisch</h2><p class="tag">Altijd op maat, bij jullie op locatie.</p></div>
@@ -192,18 +204,6 @@
             <div><dt>Taal</dt><dd>Nederlands of Engels</dd></div>
           </dl>
         </aside>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="wrap">
-      <div class="sec-head"><h2 class="topic" id="ervaringen">Ervaringen</h2><p class="tag">Wat anderen zeggen.</p></div>
-      <div class="quotes">
-        <blockquote><p>“…niet droog op een slide, maar tastbaar en direct toepasbaar.”</p><footer>Deelnemer · trainingsdag Storytelling &amp; Presenteren</footer></blockquote>
-        <blockquote><p>“Before the training day, I wasn’t sure what to expect and was a bit nervous. However, those feelings disappeared as soon as the training began. I felt very comfortable being vulnerable and experimenting with presenting.”</p><footer>Deelnemer · trainingsdag presenteren</footer></blockquote>
-        <blockquote><p>“…een wereld waarin verhalen niet alleen worden verteld, maar echt tot leven komen.”</p><footer>Deelnemer · trainingsdag Storytelling &amp; Presenteren</footer></blockquote>
-        
       </div>
     </div>
   </section>
@@ -234,6 +234,9 @@ var m={};l.forEach(function(a){var t=document.getElementById(a.getAttribute('hre
 var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){l.forEach(function(a){a.classList.remove('on')});m[e.target.id].classList.add('on');var a=m[e.target.id],w=a.parentNode;w.scrollLeft=a.offsetLeft-(w.clientWidth-a.offsetWidth)/2;}})},{rootMargin:'-35% 0px -60% 0px'});
 Object.keys(m).forEach(function(id){o.observe(document.getElementById(id))});})();
 </script>
-<script src="../js/consent.js?v=20261208a"></script>
+<script src="../js/consent.js?v=20261208b"></script>
+<a class="sticky-cta" href="https://calendar.app.google/wpX4HkEmAkB27zdS8" target="_blank" rel="noopener">Plan een gratis kennismaking</a>
+<script>(function(){var b=document.querySelector('.sticky-cta'),h=document.querySelector('.hero'),k=document.getElementById('kennismaking');if(!b)return;var pastHero=false,atBook=false;function u(){b.classList.toggle('show',pastHero&&!atBook);var c=document.getElementById('cookiebar');b.style.bottom=c?(c.offsetHeight+12)+'px':''}
+if('IntersectionObserver' in window){if(h)new IntersectionObserver(function(e){pastHero=!e[0].isIntersecting;u()}).observe(h);else pastHero=true;if(k)new IntersectionObserver(function(e){atBook=e[0].isIntersecting;u()}).observe(k)}setInterval(u,1500)})();</script>
 </body>
 </html>
