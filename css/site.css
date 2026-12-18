@@ -493,3 +493,28 @@ html{scroll-padding-top:130px}
 .ond-top{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center;margin-bottom:clamp(22px,3vw,36px)}
 .ond-top .sec-head{margin-bottom:0}.ond-top .peek{aspect-ratio:4/3;margin:0}
 @media (max-width:760px){.ond-top{grid-template-columns:1fr;gap:18px}.ond-top .peek{aspect-ratio:16/7}}
+/* Coaching: wat het oplevert, zo ziet het eruit */
+.hero .lead2{color:var(--sand);font-size:16px;margin:-6px 0 22px;max-width:52ch}
+.gains{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.5vw,32px)}
+.gains article{border-top:2px solid var(--olive);padding-top:18px}
+.gains .label{font:500 12px var(--mono);letter-spacing:.1em;color:var(--ter)}
+.gains h3{font:700 clamp(24px,2.3vw,30px)/1.1 var(--serif);color:var(--olive);margin:8px 0 10px}
+.gains p{margin:0;color:var(--ink-2)}
+.facts{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin:0 0 clamp(22px,3vw,36px);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.facts div{padding:16px 16px 16px 0}.facts div+div{padding-left:16px;border-left:1px solid var(--rule)}
+.facts dt{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--moss);margin-bottom:6px}
+.facts dd{margin:0;font-size:15px;line-height:1.4;color:var(--ink)}
+.routes{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,2.5vw,28px)}
+.routes article{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;align-items:flex-start}
+.routes article:last-child{background:var(--olive);color:var(--cream);border-color:var(--olive)}
+.routes .label{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ter)}
+.routes article:last-child .label{color:var(--sand)}
+.routes h3{font:700 clamp(26px,2.6vw,34px)/1.05 var(--serif);margin:8px 0 12px;color:var(--olive)}
+.routes article:last-child h3{color:var(--cream)}
+.routes p{margin:0 0 12px}.routes .price{font-size:18px;margin-top:4px}
+.routes .intro{background:var(--sand-2);border-radius:12px;padding:10px 14px;font-size:15px}
+.routes .intro span{display:block;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ter);margin-bottom:2px}
+.routes .intro em{color:var(--ter)}
+.routes .btn{margin-top:auto}
+.btn-ghost{background:transparent;color:var(--cream);border:1px solid var(--sand)}
+@media (max-width:900px){.gains,.routes{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.facts div+div{border-left:0;padding-left:0}.facts div{border-bottom:1px solid var(--rule);padding-right:12px}}
