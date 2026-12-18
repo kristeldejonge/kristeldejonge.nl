@@ -542,3 +542,10 @@ p.tag{font-size:clamp(20px,1.75vw,24px);max-width:42ch}
 .proef .band-dark .gains .label{font:500 44px/1 var(--serif);letter-spacing:0;color:#c8673f;display:block;margin-bottom:6px}
 .proef .band-dark .gains article{border-top:2px solid #c8673f}
 .proef .common-small{margin-top:14px;font-size:17px;color:var(--ink-2)}
+.proef .rl{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.proef .rl .big{font:italic 500 clamp(28px,3vw,40px)/1.2 var(--serif);color:var(--olive);margin:18px 0 24px}
+.proef .rl img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r)}
+.proef .rl-txt p{margin:0 0 16px}.proef .rl-txt{padding-top:clamp(0px,6vw,90px)}
+.proef .rfacts{list-style:none;padding:0;margin:0 0 16px;font-size:15px}.proef .rfacts li{padding:7px 0;border-bottom:1px solid var(--rule)}
+.proef .routes article:last-child .rfacts li{border-bottom-color:rgba(242,236,224,.2)}
+@media (max-width:900px){.proef .rl{grid-template-columns:1fr}.proef .rl-txt{padding-top:0}}
