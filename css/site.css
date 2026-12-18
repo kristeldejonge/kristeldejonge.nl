@@ -541,3 +541,4 @@ p.tag{font-size:clamp(20px,1.75vw,24px);max-width:42ch}
 .proef .factline{font:400 17px/1.6 var(--sans);letter-spacing:0;text-transform:none;color:var(--ink-2)}.proef .factline i{color:var(--ter);font-weight:700}
 .proef .band-dark .gains .label{font:500 44px/1 var(--serif);letter-spacing:0;color:#c8673f;display:block;margin-bottom:6px}
 .proef .band-dark .gains article{border-top:2px solid #c8673f}
+.proef .common-small{margin-top:14px;font-size:17px;color:var(--ink-2)}
