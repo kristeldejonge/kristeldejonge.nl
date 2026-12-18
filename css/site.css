@@ -527,3 +527,12 @@ p.tag{font-size:clamp(20px,1.75vw,24px);max-width:42ch}
 .sec-head h2{font-size:clamp(32px,3.6vw,48px)}
 @media (min-width:1000px){body{font-size:18.5px}.sec-head p{font-size:19px}}
 .sec-head p.tag,p.tag{font-size:clamp(21px,1.85vw,26px);color:var(--ter)}
+/* Proefversie coaching */
+.proef .recog-img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:var(--r);margin-top:22px;max-width:380px}
+.proef .band-dark{background:var(--olive)}.proef .band-dark h2.topic{color:var(--cream)}.proef .band-dark p.tag{color:var(--sand)}
+.proef .band-dark .gains article{border-top-color:var(--sand)}.proef .band-dark .gains .label{color:var(--sand)}.proef .band-dark .gains h3{color:var(--cream)}.proef .band-dark .gains p{color:rgba(242,236,224,.85)}
+.proef .factline{font:500 13px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--moss);margin:-6px 0 clamp(20px,3vw,32px)}.proef .factline i{font-style:normal;color:var(--ter);padding:0 6px}
+.proef .layers details summary{cursor:pointer;font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ter);margin-top:10px;list-style:none}
+.proef .layers details summary::-webkit-details-marker{display:none}.proef .layers details summary::after{content:" +"}.proef .layers details[open] summary::after{content:" –"}
+.proef .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.proef .reveal.in{opacity:1;transform:none}
+@media (max-width:900px){.proef .recog-img{aspect-ratio:16/9;max-width:none}}
